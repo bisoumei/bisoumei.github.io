@@ -1480,3 +1480,612 @@ body.thrice-page h1 {
     top: clamp(155px, 17vw, 245px);
   }
 }
+
+
+/* =========================================
+   RESUME PAGE — FINAL LAYOUT
+   ========================================= */
+
+body.resume-page main {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 55px 5% 80px;
+}
+
+body.resume-page h1 {
+  margin: 0 0 24px;
+}
+
+.resume-page .standard-description {
+  max-width: 750px;
+  margin: 0 0 25px;
+  font-size: clamp(18px, 2vw, 26px);
+  line-height: 1.5;
+  color: #405056;
+}
+
+.resume-page .resume-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+}
+
+.resume-page .action-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px 25px;
+  background: #000;
+  color: #fff;
+  border: 1px solid #000;
+  border-radius: 999px;
+  font-size: 16px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform .2s ease,
+              background .2s ease,
+              color .2s ease;
+}
+
+.resume-page .download-button {
+  background: transparent;
+  color: #040f0f;
+}
+
+.resume-page .download-button:hover {
+  background: #000;
+  color: #fff;
+}
+
+.resume-page .resume-preview {
+  width: 100%;
+  max-width: 800px;
+  margin: 40px auto 0;
+}
+
+.resume-page .resume-preview a {
+  display: block;
+}
+
+.resume-page .resume-preview img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid rgba(0, 0, 0, .08);
+  border-radius: 4px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, .12);
+}
+
+/* Mobile résumé layout */
+
+@media (max-width: 600px) {
+
+  body.resume-page main {
+    padding: 45px 6% 60px;
+  }
+
+  body.resume-page h1 {
+    font-size: 17vw;
+    margin-bottom: 20px;
+  }
+
+  .resume-page .standard-description {
+    font-size: 18px;
+  }
+
+  .resume-page .resume-actions {
+    gap: 10px;
+  }
+
+  .resume-page .action-button {
+    padding: 12px 18px;
+    font-size: 13px;
+  }
+
+  .resume-page .resume-preview {
+    margin-top: 28px;
+  }
+
+}
+
+
+/* ABOUT PAGE — expanded professional bio */
+body.about-page .about-main {
+  padding-bottom: 45px;
+}
+
+body.about-page .page-title {
+  margin-bottom: 30px;
+}
+
+body.about-page .about-bio {
+  max-width: 680px;
+  margin-bottom: 26px;
+}
+
+body.about-page .about-bio .about-description {
+  max-width: none;
+  margin: 0 0 16px;
+  font-size: clamp(16px, 1.35vw, 19px);
+  line-height: 1.55;
+}
+
+body.about-page .about-bio .about-description:first-child {
+  font-size: clamp(22px, 1.85vw, 26px);
+  line-height: 1.35;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+body.about-page .about-bio .about-description:last-child {
+  margin-bottom: 0;
+}
+
+body.about-page .skill-tags {
+  gap: 9px 10px;
+}
+
+body.about-page .skill-tags span {
+  min-height: 34px;
+  padding: 8px 13px;
+  font-size: clamp(12px, 1vw, 14px);
+}
+
+@media (min-width: 901px) {
+  body.about-page .about-text {
+    padding-right: 24px;
+  }
+}
+
+@media (max-width: 900px) {
+  body.about-page .about-main {
+    padding-bottom: 0;
+  }
+  body.about-page .about-content {
+    gap: 28px;
+    min-height: 0;
+  }
+  body.about-page .about-image {
+    min-height: 0;
+  }
+  body.about-page .about-image img {
+    display: block;
+  }
+}
+
+@media (max-width: 600px) {
+  body.about-page .about-main {
+    padding-top: 38px;
+  }
+  body.about-page .page-title {
+    margin-bottom: 24px;
+  }
+  body.about-page .about-bio .about-description {
+    font-size: 16px;
+  }
+  body.about-page .about-bio .about-description:first-child {
+    font-size: 21px;
+  }
+}
+
+/* ABOUT PAGE — Oversized portrait with bottom alignment */
+
+@media (min-width: 901px) {
+
+  body.about-page .about-main {
+    padding-bottom: 0;
+    overflow: hidden;
+  }
+
+  body.about-page .about-content {
+    align-items: stretch;
+  }
+
+  body.about-page .about-text {
+    padding-bottom: 45px;
+  }
+
+  body.about-page .about-image {
+    position: relative;
+    align-self: stretch;
+    min-height: 0;
+    overflow: visible;
+  }
+
+  body.about-page .about-image img {
+    position: absolute;
+    width: auto;
+    height: calc(100% + 70px);
+    max-width: none;
+    top: auto;
+    bottom: 0;
+    left: -12%;
+    transform: none;
+  }
+
+}
+
+/* ABOUT PAGE — Portrait positioning refinement */
+
+@media (min-width: 901px) {
+  body.about-page .about-image img {
+    left: -42%;
+  }
+}
+
+/* ABOUT PAGE — Portrait tilt and alignment */
+
+@media (min-width: 901px) {
+  body.about-page .about-image img {
+    left: -28%;
+    bottom: -90px;
+    transform: rotate(-10deg);
+    transform-origin: bottom center;
+  }
+}
+
+
+/* =========================================
+   THRICE CASE STUDY
+========================================= */
+
+body.thrice-case-study {
+  min-height: 100vh;
+  background:
+    radial-gradient(
+      ellipse at 90% 15%,
+      #ffb1db,
+      transparent 55%
+    ),
+    radial-gradient(
+      ellipse at 5% 65%,
+      #b7f2ff,
+      transparent 60%
+    ),
+    #ffffff;
+  background-attachment: fixed;
+}
+
+body.thrice-case-study .project-detail {
+  width: 100%;
+  max-width: 1250px;
+  margin: 0 auto;
+  padding: 65px 6% 100px;
+  box-sizing: border-box;
+}
+
+.thrice-header {
+  margin: 40px 0 65px;
+}
+
+body.thrice-case-study .detail-title {
+  font-size: clamp(90px, 14vw, 200px);
+  font-weight: 700;
+  letter-spacing: -0.095em;
+  line-height: 0.95;
+  margin: 0 0 25px;
+  color: #111111;
+}
+
+.thrice-subtitle {
+  font-size: clamp(23px, 3.2vw, 42px);
+  letter-spacing: -0.045em;
+  line-height: 1.2;
+  max-width: 850px;
+  margin: 0 0 30px;
+  color: #405056;
+}
+
+.thrice-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.thrice-tags span {
+  border: 1px solid #405056;
+  border-radius: 100px;
+  padding: 9px 18px;
+  font-size: 14px;
+  color: #405056;
+}
+
+/* Case study sections */
+
+.thrice-section {
+  padding: 40px 0 50px;
+  border-top: 1px solid rgba(0, 0, 0, 0.18);
+}
+
+.thrice-section h2 {
+  font-size: clamp(32px, 5vw, 65px);
+  font-weight: 600;
+  letter-spacing: -0.065em;
+  line-height: 1.1;
+  margin: 0 0 24px;
+  color: #111111;
+}
+
+.thrice-section p {
+  font-size: clamp(17px, 1.8vw, 23px);
+  line-height: 1.6;
+  font-weight: 400;
+  max-width: 900px;
+  color: #405056;
+  margin: 0 0 20px;
+}
+
+.thrice-section p:last-child {
+  margin-bottom: 0;
+}
+
+/* Final design feature grid */
+
+.thrice-features {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 35px;
+}
+
+.thrice-feature {
+  padding: 30px;
+  border-radius: 22px;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  background: rgba(255, 255, 255, 0.38);
+}
+
+.feature-number {
+  display: block;
+  font-size: 14px;
+  color: #405056;
+  margin-bottom: 35px;
+}
+
+.thrice-feature h3 {
+  font-size: clamp(23px, 2.8vw, 35px);
+  font-weight: 600;
+  letter-spacing: -0.045em;
+  line-height: 1.15;
+  margin: 0 0 12px;
+  color: #111111;
+}
+
+.thrice-feature p {
+  font-size: 17px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Interactive prototype */
+
+.thrice-prototype .figma-embed {
+  width: 100%;
+  height: clamp(480px, 65vw, 750px);
+  margin-top: 30px;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.thrice-prototype .figma-embed iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+.thrice-prototype .project-actions {
+  margin-top: 25px;
+}
+
+/* Mobile layout */
+
+@media (max-width: 700px) {
+
+  body.thrice-case-study .project-detail {
+    padding: 45px 6% 65px;
+  }
+
+  .thrice-header {
+    margin: 35px 0 45px;
+  }
+
+  body.thrice-case-study .detail-title {
+    font-size: clamp(75px, 21vw, 130px);
+  }
+
+  .thrice-subtitle {
+    font-size: 25px;
+  }
+
+  .thrice-section {
+    padding: 30px 0 35px;
+  }
+
+  .thrice-section h2 {
+    font-size: 36px;
+  }
+
+  .thrice-section p {
+    font-size: 17px;
+  }
+
+  .thrice-features {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .thrice-feature {
+    padding: 24px;
+  }
+
+  .feature-number {
+    margin-bottom: 20px;
+  }
+
+  .thrice-tags span {
+    font-size: 12px;
+    padding: 8px 13px;
+  }
+
+  .thrice-prototype .figma-embed {
+    height: 550px;
+  }
+
+}
+
+
+/* =========================================
+   VENUS A CAPPELLA CASE STUDY
+========================================= */
+
+body.venus-case-study .venus-title {
+  font-size: clamp(65px, 9vw, 145px);
+  line-height: 1;
+  white-space: normal;
+  overflow-wrap: break-word;
+  max-width: 100%;
+}
+
+.venus-wireframes {
+  margin: 40px 0 0;
+  width: 100%;
+}
+
+.venus-wireframes a {
+  display: block;
+}
+
+.venus-wireframes img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.65);
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  box-sizing: border-box;
+  transition: opacity 0.2s ease;
+}
+
+.venus-wireframes a:hover img {
+  opacity: 0.85;
+}
+
+.venus-wireframes figcaption {
+  margin-top: 15px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #405056;
+}
+
+@media (max-width: 700px) {
+
+  body.venus-case-study .venus-title {
+    font-size: clamp(48px, 12vw, 85px);
+  }
+
+  .venus-wireframes {
+    margin-top: 25px;
+  }
+
+  .venus-wireframes img {
+    border-radius: 12px;
+  }
+
+}
+
+
+/* Two-column project layout */
+
+body.projects-page .projects-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+@media (max-width: 700px) {
+  body.projects-page .projects-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* HOME PAGE — viewport alignment and one-second entrance */
+@media (min-width: 901px) {
+  body.home-page {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    height: 100dvh;
+    min-height: 0;
+    overflow: hidden;
+  }
+  body.home-page .navbar { flex: 0 0 auto; }
+  body.home-page > main {
+    flex: 1 1 0;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+  }
+  body.home-page .home-hero {
+    flex: 1 1 0;
+    height: auto;
+    min-height: 0;
+    overflow: hidden;
+  }
+}
+
+body.home-page .hero-portrait {
+  animation: portraitEntrance .5s cubic-bezier(.16,1,.3,1) .1s both;
+}
+body.home-page .cloud-left {
+  animation: leftCloudEntrance .45s cubic-bezier(.16,1,.3,1) .2s both;
+}
+body.home-page .cloud-right {
+  animation: rightCloudEntrance .45s cubic-bezier(.16,1,.3,1) .2s both;
+}
+body.home-page .work-cloud {
+  animation: workCloudEntrance .35s ease-out .65s both;
+}
+@keyframes portraitEntrance {
+  from { translate: 0 110vh; }
+  to { translate: 0 0; }
+}
+@keyframes leftCloudEntrance {
+  from { translate: -100vw 0; }
+  to { translate: 0 0; }
+}
+@keyframes rightCloudEntrance {
+  from { translate: 100vw 0; }
+  to { translate: 0 0; }
+}
+@keyframes workCloudEntrance {
+  from { opacity: 0; visibility: hidden; }
+  to { opacity: 1; visibility: visible; }
+}
+body.home-page .work-cloud .cloud-button { opacity: 1; }
+@media (prefers-reduced-motion: reduce) {
+  body.home-page .hero-portrait,
+  body.home-page .cloud-left,
+  body.home-page .cloud-right,
+  body.home-page .work-cloud { animation: none; }
+}
+
+/* Slightly slower cloud entrance */
+
+body.home-page .cloud-left,
+body.home-page .cloud-right {
+  animation-duration: 0.65s;
+}
+
+body.home-page .work-cloud {
+  animation-delay: 0.85s;
+}
+
+/* Move landing page title slightly higher */
+
+@media (min-width: 901px) {
+  body.home-page .home-title {
+    transform: translateY(-15px);
+  }
+}
